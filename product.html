@@ -69,7 +69,7 @@ h1.product-title{font-size:1.65rem;font-weight:800;letter-spacing:-.02em;line-he
 <div class="thumbs"><div class="thumb active"><img id="thumbImg" src="" alt=""/></div></div>
 </div>
 <div>
-<div class="store-row"><div class="store-logo">K</div><div><div class="store-name">Kosher Shop</div><div class="store-sub">Sold by Kosher Shop &bull; Ships from AliExpress</div><div class="store-sub">&#8635; Ships from AliExpress &bull; delivery calculated at checkout</div></div></div>
+<div class="store-row"><div class="store-logo">K</div><div><div class="store-name">Kosher Shop</div><div class="store-sub">Sold by Kosher Shop</div><div class="store-sub">&#8635; Delivery calculated at checkout</div></div></div>
 <h1 class="product-title" id="pTitle">Product</h1>
 <div class="price-big">$10.00</div>
 <p class="desc" id="pDesc"></p>
@@ -82,7 +82,7 @@ h1.product-title{font-size:1.65rem;font-weight:800;letter-spacing:-.02em;line-he
 <div class="p-total"><span>Total</span><span id="totalPrice">$10.00</span></div>
 <div class="total-note">(before tax &amp; shipping)</div>
 <a class="buy-btn" id="buyBtn" href="#" target="_blank" rel="noopener">Buy Direct &amp; Checkout &mdash; $10.00</a>
-<div class="secure-line">&#128274; Secure checkout on AliExpress &bull; Sold by Kosher Shop</div>
+<div class="secure-line">&#128274; Secure checkout &bull; Sold by Kosher Shop</div>
 </div>
 <div class="details-box" id="detailsBox">
 <button class="details-head" id="detailsHead">Product Details <span class="chev">&#9662;</span></button>
@@ -111,9 +111,9 @@ function renderQty(){document.getElementById("qtyVal").textContent=qty;document.
 document.getElementById("qtyPlus").addEventListener("click",()=>{qty++;renderQty();});
 document.getElementById("qtyMinus").addEventListener("click",()=>{if(qty>1)qty--;renderQty();});
 const buy=document.getElementById("buyBtn");buy.href=item.url;
-const rows=[["Section",item.section],["Category",item.category],["Sold by","Kosher Shop"],["Ships from","AliExpress"],["Delivery","Calculated at checkout on AliExpress"],["Tax","At checkout"]];
+const rows=[["Section",item.section],["Category",item.category],["Sold by","Kosher Shop"],["Delivery","Calculated at checkout"],["Tax","At checkout"]];
 rows.push(["Listed at","$10.00 before tax & shipping"]);
-rows.push(["View on AliExpress",'<a href="'+item.url+'" target="_blank" rel="noopener">Open listing &rarr;</a>']);
+rows.push(["View full listing",'<a href="'+item.url+'" target="_blank" rel="noopener">Open listing &rarr;</a>']);
 document.getElementById("detailsBody").innerHTML=rows.map(r=>'<div class="d-row"><span>'+r[0]+'</span><span>'+r[1]+"</span></div>").join("");
 const box=document.getElementById("detailsBox");
 document.getElementById("detailsHead").addEventListener("click",()=>box.classList.toggle("open"));
